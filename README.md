@@ -8,7 +8,7 @@ Trabalho com front-end desde 2009. Desenho fluxos, escrevo código e acompanho o
 
 `Angular` · `TypeScript` · `RxJS`
 
-- [Trade Arena](https://andre.is-a.dev/?utm_source=github&utm_medium=referral#momento-2025) — desenvolvo as interfaces de ligas e torneios.
+- [Trade Arena](https://andre.is-a.dev/?utm_source=github&utm_medium=referral#momento-2025) — desenvolvi as interfaces de ligas e torneios.
 - [Acordim](https://andre.is-a.dev/?utm_source=github&utm_medium=referral#frame-nos-apresentacao) — criei um app para dividir as contas de casa e ver quanto cada pessoa ainda precisa acertar.
 - [waka’wã](https://andre.is-a.dev/?utm_source=github&utm_medium=referral#frame-wakawa-apresentacao) — estou construindo um navegador para Windows que reúne a página, o código do projeto e o Codex na mesma janela.
 
